@@ -3654,7 +3654,4 @@
         <item quantity="other">%d clip</item>
     </plurals>
 
-<string name="update_optimized_install_title">Ứng dụng sẽ đóng trong quá trình cập nhật</string>
-<string name="update_optimized_install_message_reopens">Khi bật cài đặt tối ưu hóa, ứng dụng sẽ đóng trong khi Android cài đặt và tối ưu hóa bản cập nhật, và không thể mở cho đến khi hoàn tất. Quá trình này có thể mất khoảng một phút. Đây là bình thường: ứng dụng sẽ tự mở lại khi hoàn tất.</string>
-<string name="update_optimized_install_message">Khi bật cài đặt tối ưu hóa, ứng dụng sẽ đóng trong khi Android cài đặt và tối ưu hóa bản cập nhật, và không thể mở cho đến khi hoàn tất. Quá trình này có thể mất khoảng một phút. Đây là bình thường: vui lòng đợi, sau đó mở lại ứng dụng.</string>
 </resources>

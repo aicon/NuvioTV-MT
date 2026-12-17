@@ -3616,7 +3616,4 @@
         <item quantity="other">%d קטעים</item>
     </plurals>
 
-<string name="update_optimized_install_title">האפליקציה נסגרת במהלך העדכון הזה</string>
-<string name="update_optimized_install_message_reopens">כשההתקנה המותאמת מופעלת, האפליקציה נסגרת בזמן ש-Android מתקין ומבצע אופטימיזציה לעדכון, ואי אפשר לפתוח אותה עד שהתהליך מסתיים. זה יכול לקחת כדקה. זה תקין: האפליקציה נפתחת שוב מעצמה בסיום.</string>
-<string name="update_optimized_install_message">כשההתקנה המותאמת מופעלת, האפליקציה נסגרת בזמן ש-Android מתקין ומבצע אופטימיזציה לעדכון, ואי אפשר לפתוח אותה עד שהתהליך מסתיים. זה יכול לקחת כדקה. זה תקין: יש להמתין ואז לפתוח את האפליקציה שוב.</string>
 </resources>

@@ -3624,7 +3624,4 @@
     </plurals>
 
 
-<string name="update_optimized_install_title">Aplikacija se zatvara tokom ovog ažuriranja</string>
-<string name="update_optimized_install_message_reopens">Kada je optimizovana instalacija uključena, aplikacija se zatvara dok Android instalira i optimizuje ažuriranje i ne može se otvoriti dok se to ne završi. Ovo može trajati oko minut. To je normalno: aplikacija se sama ponovo otvara kada se završi.</string>
-<string name="update_optimized_install_message">Kada je optimizovana instalacija uključena, aplikacija se zatvara dok Android instalira i optimizuje ažuriranje i ne može se otvoriti dok se to ne završi. Ovo može trajati oko minut. To je normalno: sačekajte, a zatim ponovo otvorite aplikaciju.</string>
 </resources>

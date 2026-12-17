@@ -4323,7 +4323,4 @@
     <string name="usenet_stats_sessions">Sessioner</string>
     <string name="usenet_stats_sessions_failed">%1$d (%2$d kunde inte öppnas)</string>
 
-<string name="update_optimized_install_title">Appen stängs under uppdateringen</string>
-<string name="update_optimized_install_message_reopens">När optimerad installation är aktiverad stängs appen medan Android installerar och optimerar uppdateringen. Under tiden går det inte att öppna appen. Det är normalt och kan ta ungefär en minut. Appen öppnas automatiskt igen när allt är klart.</string>
-<string name="update_optimized_install_message">När optimerad installation är aktiverad stängs appen medan Android installerar och optimerar uppdateringen. Under tiden går det inte att öppna appen. Det är normalt och kan ta ungefär en minut. Vänta tills installationen är klar och öppna sedan appen igen.</string>
 </resources>

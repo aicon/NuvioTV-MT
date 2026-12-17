@@ -3674,7 +3674,4 @@
     <string name="player_subtitles_turned_on">Titulky zapnuté</string>
     <string name="player_subtitles_turned_off">Titulky vypnuté</string>
 
-<string name="update_optimized_install_title">Počas tejto aktualizácie sa aplikácia zatvorí</string>
-<string name="update_optimized_install_message_reopens">Pri zapnutej optimalizovanej inštalácii sa aplikácia zatvorí, kým Android aktualizáciu nainštaluje a optimalizuje, a nedá sa otvoriť, kým sa to nedokončí. Môže to trvať približne minútu. Je to normálne: po dokončení sa aplikácia sama znova otvorí.</string>
-<string name="update_optimized_install_message">Pri zapnutej optimalizovanej inštalácii sa aplikácia zatvorí, kým Android aktualizáciu nainštaluje a optimalizuje, a nedá sa otvoriť, kým sa to nedokončí. Môže to trvať približne minútu. Je to normálne: počkajte a potom aplikáciu znova otvorte.</string>
 </resources>

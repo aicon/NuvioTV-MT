@@ -3609,7 +3609,4 @@
         <item quantity="other">%d clip</item>
     </plurals>
 
-<string name="update_optimized_install_title">L\'app si chiude durante questo aggiornamento</string>
-<string name="update_optimized_install_message_reopens">Con le installazioni ottimizzate attive, l\'app si chiude mentre Android installa e ottimizza l\'aggiornamento e non può essere aperta finché l\'operazione non termina. Può richiedere circa un minuto. È normale: al termine l\'app si riapre da sola.</string>
-<string name="update_optimized_install_message">Con le installazioni ottimizzate attive, l\'app si chiude mentre Android installa e ottimizza l\'aggiornamento e non può essere aperta finché l\'operazione non termina. Può richiedere circa un minuto. È normale: attendi, poi apri di nuovo l\'app.</string>
 </resources>

@@ -3590,7 +3590,4 @@
         <item quantity="other">%d isječaka</item>
     </plurals>
 
-<string name="update_optimized_install_title">Aplikacija se zatvara tijekom ovog ažuriranja</string>
-<string name="update_optimized_install_message_reopens">Uz uključene optimizirane instalacije, aplikacija se zatvara dok Android instalira i optimizira ažuriranje te se ne može otvoriti dok to ne završi. To može potrajati otprilike minutu. To je normalno: aplikacija se sama ponovno otvara kada završi.</string>
-<string name="update_optimized_install_message">Uz uključene optimizirane instalacije, aplikacija se zatvara dok Android instalira i optimizira ažuriranje te se ne može otvoriti dok to ne završi. To može potrajati otprilike minutu. To je normalno: pričekaj, a zatim ponovno otvori aplikaciju.</string>
 </resources>

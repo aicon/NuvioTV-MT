@@ -3627,7 +3627,4 @@
     </plurals>
 
 
-<string name="update_optimized_install_title">De app sluit tijdens deze update</string>
-<string name="update_optimized_install_message_reopens">Omdat \"Updates optimaliseren tijdens installatie\" aanstaat, sluit de app terwijl Android de update installeert en optimaliseert, en kan de app pas weer worden geopend als dat klaar is. Dit kan ongeveer een minuut duren. Dit is normaal: de app opent vanzelf weer zodra dit klaar is.</string>
-<string name="update_optimized_install_message">Omdat \"Updates optimaliseren tijdens installatie\" aanstaat, sluit de app terwijl Android de update installeert en optimaliseert, en kan de app pas weer worden geopend als dat klaar is. Dit kan ongeveer een minuut duren. Dit is normaal: wacht even en open de app daarna opnieuw.</string>
 </resources>

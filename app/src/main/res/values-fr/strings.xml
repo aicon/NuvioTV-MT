@@ -218,6 +218,7 @@
     <string name="detail_added_to_library">Ajouté à la bibliothèque.</string>
     <string name="cd_in_library">Dans la bibliothèque</string>
     <string name="detail_removed_from_library">Retiré de la bibliothèque.</string>
+    <string name="library_added_to_status">Ajouté à «&#160;%1$s&#160;».</string>
     <string name="detail_episode_marked_watched">Épisode marqué comme vu.</string>
     <string name="detail_episode_marked_unwatched">Épisode marqué comme non vu.</string>
     <string name="detail_episode_marked_rewatched">Épisode marqué comme revu.</string>
@@ -3653,7 +3654,4 @@
         <item quantity="other">%d clips</item>
     </plurals>
 
-<string name="update_optimized_install_title">L’application se ferme pendant cette mise à jour</string>
-<string name="update_optimized_install_message_reopens">Lorsque l’optimisation des mises à jour est activée, l’application se ferme pendant qu’Android installe et optimise la mise à jour, et elle ne peut pas être ouverte tant que l’opération n’est pas terminée. Cela peut prendre environ une minute. C’est normal&#160;: l’application se rouvre d’elle-même une fois l’opération terminée.</string>
-<string name="update_optimized_install_message">Lorsque l’optimisation des mises à jour est activée, l’application se ferme pendant qu’Android installe et optimise la mise à jour, et elle ne peut pas être ouverte tant que l’opération n’est pas terminée. Cela peut prendre environ une minute. C’est normal&#160;: patientez, puis rouvrez l’application.</string>
 </resources>

@@ -3622,9 +3622,6 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="calendar_premiere">Premier</string>
     <string name="calendar_next_airing">Következő: %1$s</string>
     <string name="nav_calendar">Naptár</string>
-    <string name="update_optimized_install_title">Az alkalmazás bezárul a frissítés közben</string>
-    <string name="update_optimized_install_message">Bekapcsolt optimalizált telepítésnél az alkalmazás bezárul, amíg az Android telepíti és optimalizálja a frissítést, és ennek befejezéséig nem nyitható meg. Ez körülbelül egy percig tarthat. Ez normális: várj, majd nyisd meg újra az alkalmazást.</string>
-    <string name="update_optimized_install_message_reopens">Bekapcsolt optimalizált telepítésnél az alkalmazás bezárul, amíg az Android telepíti és optimalizálja a frissítést, és ennek befejezéséig nem nyitható meg. Ez körülbelül egy percig tarthat. Ez normális: az alkalmazás magától újra megnyílik, amint végzett.</string>
     <string name="update_use_system_installer">Android-telepítő használata optimalizálás nélkül</string>
     <string name="web_debrid_preset_detailed">Részletes előbeállítás</string>
     <plurals name="cw_premiere_in_days">
@@ -3663,4 +3660,6 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="subtitle_sync_stat_user_delay">Saját késleltetés</string>
     <string name="player_subtitles_turned_on">Feliratok bekapcsolva</string>
     <string name="player_subtitles_turned_off">Feliratok kikapcsolva</string>
+
+    <string name="library_added_to_status">Hozzáadva: %1$s</string>
 </resources>

@@ -3664,7 +3664,4 @@
         <item quantity="other">%d clips</item>
     </plurals>
 
-<string name="update_optimized_install_title">The app closes during this update</string>
-<string name="update_optimized_install_message_reopens">With optimized installs on, the app closes while Android installs and optimizes the update, and it can\'t be opened until that finishes. This can take about a minute. This is normal: the app opens again by itself when it is done.</string>
-<string name="update_optimized_install_message">With optimized installs on, the app closes while Android installs and optimizes the update, and it can\'t be opened until that finishes. This can take about a minute. This is normal: wait, then open the app again.</string>
 </resources>

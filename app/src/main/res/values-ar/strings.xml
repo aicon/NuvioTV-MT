@@ -3659,7 +3659,4 @@
     <string name="web_stream_badge_importing">جارٍ الاستيراد\u2026</string>
     <string name="web_stream_badge_load_error">تعذر تحميل إعدادات شارات البث</string>
 
-<string name="update_optimized_install_title">سيُغلق التطبيق أثناء هذا التحديث</string>
-<string name="update_optimized_install_message_reopens">عند تفعيل التثبيت المحسّن، يُغلق التطبيق أثناء تثبيت نظام Android للتحديث وتحسينه، ولا يمكن فتحه حتى تكتمل العملية. قد يستغرق ذلك نحو دقيقة، وهذا أمر طبيعي. سيُفتح التطبيق تلقائيًا عند الانتهاء.</string>
-<string name="update_optimized_install_message">عند تفعيل التثبيت المحسّن، يُغلق التطبيق أثناء تثبيت نظام Android للتحديث وتحسينه، ولا يمكن فتحه حتى تكتمل العملية. قد يستغرق ذلك نحو دقيقة، وهذا أمر طبيعي. انتظر ثم أعد فتح التطبيق.</string>
 </resources>
