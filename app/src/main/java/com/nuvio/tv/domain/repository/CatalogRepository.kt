@@ -18,5 +18,21 @@ interface CatalogRepository {
         supportsSkip: Boolean = false,
         posterScreen: com.nuvio.tv.core.poster.CustomPosterScreen = com.nuvio.tv.core.poster.CustomPosterScreen.HOME,
         forceRefresh: Boolean = false,
+        bypassPrefetch: Boolean = false,
     ): Flow<NetworkResult<CatalogRow>>
+
+    fun prefetchCatalog(
+        addonBaseUrl: String,
+        addonId: String,
+        addonName: String,
+        catalogId: String,
+        catalogName: String,
+        type: String,
+        skipStep: Int = 100,
+        supportsSkip: Boolean = false,
+        posterScreen: com.nuvio.tv.core.poster.CustomPosterScreen = com.nuvio.tv.core.poster.CustomPosterScreen.HOME,
+        profileId: Int? = null
+    ) {}
+
+    fun clearPrefetchedCatalogs() {}
 }

@@ -491,7 +491,6 @@
     <string name="settings_layout">Izgled</string>
     <string name="settings_content_discovery">Sadržaj i otkrivanje</string>
     <string name="settings_content_discovery_subtitle">Dodaci, pluginovi, katalozi i izvori za otkrivanje</string>
-    <string name="settings_content_discovery_addons_subtitle">Upravljaj dodacima, redoslijedom kataloga i kolekcijama</string>
     <string name="settings_content_discovery_plugins_subtitle">Upravljaj repozitorijima i pružateljima streamova</string>
     <string name="settings_plugins">Pluginovi</string>
     <string name="settings_plugins_subtitle">Repozitoriji i pružatelji</string>
@@ -2602,9 +2601,6 @@
     <string name="update_close">Zatvori</string>
     <string name="update_open_settings">Otvori postavke</string>
     <string name="update_install">Instaliraj</string>
-    <string name="update_optimized_install_title">Aplikacija se zatvara tijekom ovog ažuriranja</string>
-    <string name="update_optimized_install_message">Uz uključene optimizirane instalacije, aplikacija se zatvara dok Android instalira i optimizira ažuriranje te se ne može otvoriti dok to ne završi. To može potrajati otprilike minutu. To je normalno: pričekaj, a zatim ponovno otvori aplikaciju.</string>
-    <string name="update_optimized_install_message_reopens">Uz uključene optimizirane instalacije, aplikacija se zatvara dok Android instalira i optimizira ažuriranje te se ne može otvoriti dok to ne završi. To može potrajati otprilike minutu. To je normalno: aplikacija se sama ponovno otvara kada završi.</string>
     <string name="update_use_system_installer">Koristi Android instalacijski program bez optimizacije</string>
     <string name="update_ignore">Zanemari</string>
 
@@ -3593,4 +3589,8 @@
         <item quantity="few">%d isječka</item>
         <item quantity="other">%d isječaka</item>
     </plurals>
+
+<string name="update_optimized_install_title">Aplikacija se zatvara tijekom ovog ažuriranja</string>
+<string name="update_optimized_install_message_reopens">Uz uključene optimizirane instalacije, aplikacija se zatvara dok Android instalira i optimizira ažuriranje te se ne može otvoriti dok to ne završi. To može potrajati otprilike minutu. To je normalno: aplikacija se sama ponovno otvara kada završi.</string>
+<string name="update_optimized_install_message">Uz uključene optimizirane instalacije, aplikacija se zatvara dok Android instalira i optimizira ažuriranje te se ne može otvoriti dok to ne završi. To može potrajati otprilike minutu. To je normalno: pričekaj, a zatim ponovno otvori aplikaciju.</string>
 </resources>

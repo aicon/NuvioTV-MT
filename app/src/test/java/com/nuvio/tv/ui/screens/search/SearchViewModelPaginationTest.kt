@@ -148,7 +148,8 @@ class SearchViewModelPaginationTest {
             extraArgs: Map<String, String>,
             supportsSkip: Boolean,
             posterScreen: com.nuvio.tv.core.poster.CustomPosterScreen,
-            forceRefresh: Boolean
+            forceRefresh: Boolean,
+            bypassPrefetch: Boolean
         ): Flow<NetworkResult<CatalogRow>> = flow {
             val query = extraArgs["search"].orEmpty()
             skips.add(skip)

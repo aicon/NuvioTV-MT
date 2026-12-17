@@ -269,7 +269,6 @@
     <string name="settings_layout">Layout</string>
     <string name="settings_content_discovery">Innehåll och upptäckt</string>
     <string name="settings_content_discovery_subtitle">Tillägg, insticksmoduler, kataloger och källor till nytt innehåll</string>
-    <string name="settings_content_discovery_addons_subtitle">Hantera tillägg, katalogordning och samlingar</string>
     <string name="settings_content_discovery_plugins_subtitle">Hantera kodförråd och uppspelningskällor</string>
     <string name="settings_plugins">Insticksmoduler</string>
     <string name="settings_plugins_subtitle">Kodförråd och leverantörer</string>
@@ -1921,9 +1920,6 @@
     <string name="update_close">Stäng</string>
     <string name="update_open_settings">Öppna inställningar</string>
     <string name="update_install">Installera</string>
-    <string name="update_optimized_install_title">Appen stängs under uppdateringen</string>
-    <string name="update_optimized_install_message">När optimerad installation är aktiverad stängs appen medan Android installerar och optimerar uppdateringen. Under tiden går det inte att öppna appen. Det är normalt och kan ta ungefär en minut. Vänta tills installationen är klar och öppna sedan appen igen.</string>
-    <string name="update_optimized_install_message_reopens">När optimerad installation är aktiverad stängs appen medan Android installerar och optimerar uppdateringen. Under tiden går det inte att öppna appen. Det är normalt och kan ta ungefär en minut. Appen öppnas automatiskt igen när allt är klart.</string>
     <string name="update_use_system_installer">Använd Androids installationsprogram utan optimering</string>
     <string name="update_ignore">Ignorera</string>
     <!-- Update flow errors -->
@@ -4326,4 +4322,8 @@
     <string name="usenet_stats_first_byte">Första byte</string>
     <string name="usenet_stats_sessions">Sessioner</string>
     <string name="usenet_stats_sessions_failed">%1$d (%2$d kunde inte öppnas)</string>
+
+<string name="update_optimized_install_title">Appen stängs under uppdateringen</string>
+<string name="update_optimized_install_message_reopens">När optimerad installation är aktiverad stängs appen medan Android installerar och optimerar uppdateringen. Under tiden går det inte att öppna appen. Det är normalt och kan ta ungefär en minut. Appen öppnas automatiskt igen när allt är klart.</string>
+<string name="update_optimized_install_message">När optimerad installation är aktiverad stängs appen medan Android installerar och optimerar uppdateringen. Under tiden går det inte att öppna appen. Det är normalt och kan ta ungefär en minut. Vänta tills installationen är klar och öppna sedan appen igen.</string>
 </resources>

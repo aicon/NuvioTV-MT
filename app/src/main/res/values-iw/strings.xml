@@ -490,7 +490,6 @@
     <string name="settings_layout">תצוגה</string>
     <string name="settings_content_discovery">תוכן וגילוי</string>
     <string name="settings_content_discovery_subtitle">תוספים, פלאגינים, קטלוגים ומקורות גילוי</string>
-    <string name="settings_content_discovery_addons_subtitle">ניהול תוספים, סדר קטלוג ואוספים</string>
     <string name="settings_content_discovery_plugins_subtitle">ניהול מאגרים וספקי מקורות</string>
     <string name="settings_plugins">פלאגינים</string>
     <string name="settings_plugins_subtitle">מאגרים וספקים</string>
@@ -2616,9 +2615,6 @@
     <string name="update_close">סגירה</string>
     <string name="update_open_settings">פתיחת הגדרות</string>
     <string name="update_install">התקנה</string>
-    <string name="update_optimized_install_title">האפליקציה נסגרת במהלך העדכון הזה</string>
-    <string name="update_optimized_install_message">כשההתקנה המותאמת מופעלת, האפליקציה נסגרת בזמן ש-Android מתקין ומבצע אופטימיזציה לעדכון, ואי אפשר לפתוח אותה עד שהתהליך מסתיים. זה יכול לקחת כדקה. זה תקין: יש להמתין ואז לפתוח את האפליקציה שוב.</string>
-    <string name="update_optimized_install_message_reopens">כשההתקנה המותאמת מופעלת, האפליקציה נסגרת בזמן ש-Android מתקין ומבצע אופטימיזציה לעדכון, ואי אפשר לפתוח אותה עד שהתהליך מסתיים. זה יכול לקחת כדקה. זה תקין: האפליקציה נפתחת שוב מעצמה בסיום.</string>
     <string name="update_use_system_installer">שימוש במתקין של Android ללא אופטימיזציה</string>
     <string name="update_ignore">התעלמות</string>
 
@@ -3619,4 +3615,8 @@
         <item quantity="two">שני קטעים</item>
         <item quantity="other">%d קטעים</item>
     </plurals>
+
+<string name="update_optimized_install_title">האפליקציה נסגרת במהלך העדכון הזה</string>
+<string name="update_optimized_install_message_reopens">כשההתקנה המותאמת מופעלת, האפליקציה נסגרת בזמן ש-Android מתקין ומבצע אופטימיזציה לעדכון, ואי אפשר לפתוח אותה עד שהתהליך מסתיים. זה יכול לקחת כדקה. זה תקין: האפליקציה נפתחת שוב מעצמה בסיום.</string>
+<string name="update_optimized_install_message">כשההתקנה המותאמת מופעלת, האפליקציה נסגרת בזמן ש-Android מתקין ומבצע אופטימיזציה לעדכון, ואי אפשר לפתוח אותה עד שהתהליך מסתיים. זה יכול לקחת כדקה. זה תקין: יש להמתין ואז לפתוח את האפליקציה שוב.</string>
 </resources>

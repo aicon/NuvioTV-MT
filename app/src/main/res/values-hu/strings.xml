@@ -3635,4 +3635,32 @@ Próbálj meg egy másik forrást. [%1$s]</string>
             <item quantity="one">%d epizód</item>
             <item quantity="other">%d epizód</item>
         </plurals>
+
+    <string name="settings_content_discovery_addons_list_subtitle">Kiegészítők telepítése, eltávolítása és sorrendjük beállítása</string>
+    <string name="settings_content_discovery_section_sources">Források</string>
+    <string name="settings_content_discovery_section_home">Kezdőlap</string>
+    <string name="player_play_without_audio">Lejátszás hang nélkül</string>
+    <string name="player_audio_unavailable_hint">Ennek a streamnek a hangsávja nem fejthető vissza, mert hiányzik a DRM-kulcsa. A videót hang nélkül így is megnézheted.</string>
+    <string name="autosync_status_partial">Részben szinkronizálva</string>
+    <string name="autosync_status_disabled">Kikapcsolva</string>
+    <string name="subtitle_sync_panel_title">Feliratszinkronizálás</string>
+    <string name="subtitle_sync_force_audio">Szinkronizálás a hanghoz</string>
+    <string name="subtitle_sync_force_audio_desc">A beágyazott feliratok figyelmen kívül hagyása, és ennek a feliratnak az illesztése a párbeszédekhez</string>
+    <string name="subtitle_sync_use_embedded">Szinkronizálás a beágyazott feliratokhoz</string>
+    <string name="subtitle_sync_use_embedded_desc">Visszatérés a videóban lévő feliratokhoz illesztett időzítéshez</string>
+    <string name="subtitle_sync_disable">Automatikus szinkronizálás kikapcsolása</string>
+    <string name="subtitle_sync_disable_desc">A felirat megjelenítése az eredeti időzítésével</string>
+    <string name="subtitle_sync_enable">Automatikus szinkronizálás bekapcsolása</string>
+    <string name="subtitle_sync_enable_desc">A felirat újraszinkronizálása</string>
+    <string name="subtitle_sync_stat_source">Szinkronizálva ehhez</string>
+    <string name="subtitle_sync_source_embedded">Beágyazott feliratok</string>
+    <string name="subtitle_sync_source_audio">Hang</string>
+    <string name="subtitle_sync_stat_offset">Jelenlegi eltolás</string>
+    <string name="subtitle_sync_stat_offset_kept">Mért eltolás (nincs alkalmazva)</string>
+    <string name="subtitle_sync_stat_speed">Sebességkorrekció</string>
+    <string name="subtitle_sync_stat_segments">Eltérő eltolású részek</string>
+    <string name="subtitle_sync_stat_coverage">Illesztett sorok</string>
+    <string name="subtitle_sync_stat_user_delay">Saját késleltetés</string>
+    <string name="player_subtitles_turned_on">Feliratok bekapcsolva</string>
+    <string name="player_subtitles_turned_off">Feliratok kikapcsolva</string>
 </resources>

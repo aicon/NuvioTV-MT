@@ -432,7 +432,6 @@
 <string name="settings_layout">Aspetto</string>
 <string name="settings_content_discovery">Contenuti e scoperta</string>
 <string name="settings_content_discovery_subtitle">Add-on, plugin, cataloghi e sorgenti di scoperta</string>
-<string name="settings_content_discovery_addons_subtitle">Gestisci add-on, ordine dei cataloghi e collezioni</string>
 <string name="settings_content_discovery_plugins_subtitle">Gestisci repository e provider di stream</string>
 <string name="settings_plugins">Plugin</string>
 <string name="settings_plugins_subtitle">Repository e provider</string>
@@ -3559,9 +3558,6 @@
     <string name="library_empty_simkl_hint">Cambia i filtri o usa il tasto + nei dettagli per aggiungere elementi a uno stato Simkl</string>
     <string name="cast_detail_filter_all">Tutti</string>
     <string name="update_installed_automatically">Aggiornata automaticamente mentre il dispositivo era inattivo</string>
-    <string name="update_optimized_install_title">L\'app si chiude durante questo aggiornamento</string>
-    <string name="update_optimized_install_message">Con le installazioni ottimizzate attive, l\'app si chiude mentre Android installa e ottimizza l\'aggiornamento e non può essere aperta finché l\'operazione non termina. Può richiedere circa un minuto. È normale: attendi, poi apri di nuovo l\'app.</string>
-    <string name="update_optimized_install_message_reopens">Con le installazioni ottimizzate attive, l\'app si chiude mentre Android installa e ottimizza l\'aggiornamento e non può essere aperta finché l\'operazione non termina. Può richiedere circa un minuto. È normale: al termine l\'app si riapre da sola.</string>
     <string name="update_use_system_installer">Usa il programma di installazione di Android senza ottimizzazione</string>
     <string name="plugin_repo_delete_confirm_title">Eliminare il repository?</string>
     <string name="plugin_repo_delete_confirm_message">Vuoi davvero eliminarlo?</string>
@@ -3612,4 +3608,8 @@
         <item quantity="one">%d clip</item>
         <item quantity="other">%d clip</item>
     </plurals>
+
+<string name="update_optimized_install_title">L\'app si chiude durante questo aggiornamento</string>
+<string name="update_optimized_install_message_reopens">Con le installazioni ottimizzate attive, l\'app si chiude mentre Android installa e ottimizza l\'aggiornamento e non può essere aperta finché l\'operazione non termina. Può richiedere circa un minuto. È normale: al termine l\'app si riapre da sola.</string>
+<string name="update_optimized_install_message">Con le installazioni ottimizzate attive, l\'app si chiude mentre Android installa e ottimizza l\'aggiornamento e non può essere aperta finché l\'operazione non termina. Può richiedere circa un minuto. È normale: attendi, poi apri di nuovo l\'app.</string>
 </resources>
