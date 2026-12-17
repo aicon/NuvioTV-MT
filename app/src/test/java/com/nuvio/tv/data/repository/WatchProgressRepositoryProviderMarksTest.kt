@@ -1,6 +1,7 @@
 package com.nuvio.tv.data.repository
 
 import com.nuvio.tv.TestPreferencesStore
+import com.nuvio.tv.core.addon.MediaTrailWatchedSync
 import com.nuvio.tv.core.auth.AuthManager
 import com.nuvio.tv.core.profile.ProfileManager
 import com.nuvio.tv.core.tracking.TrackingHistoryWriterRegistry
@@ -162,7 +163,11 @@ class WatchProgressRepositoryProviderMarksTest {
         val store = TestPreferencesStore()
         val factory = mockk<ProfileDataStoreFactory>()
         every { factory.get(any(), any()) } returns store
-        val watchedPreferences = WatchedItemsPreferences(factory, profileManager)
+        val watchedPreferences = WatchedItemsPreferences(
+            factory,
+            profileManager,
+            mockk<MediaTrailWatchedSync>(relaxed = true)
+        )
 
         val providerWatched = MutableStateFlow(setOf(SENTINEL))
         val providerReported = MutableStateFlow(setOf(SENTINEL))

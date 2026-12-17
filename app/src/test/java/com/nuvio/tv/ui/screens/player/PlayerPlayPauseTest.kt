@@ -5,9 +5,7 @@ import androidx.media3.exoplayer.ExoPlayer
 import com.nuvio.tv.core.party.PartyRepository
 import com.nuvio.tv.core.party.PartyUiState
 import com.nuvio.tv.data.local.InternalPlayerEngine
-import com.nuvio.tv.data.repository.AddonEventDispatcher
-import com.nuvio.tv.data.repository.AddonPlayerAction
-import com.nuvio.tv.data.repository.AddonPlayerEventTarget
+import com.nuvio.tv.core.addon.AddonPlayerEventDispatcher
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.verify
@@ -57,38 +55,36 @@ class PlayerPlayPauseTest {
     }
 
     @Test
-    fun `manual pause during a rebuffer notifies the active addon`() {
-        verifyExplicitPauseNotification(Player.STATE_BUFFERING, hasRenderedFirstFrame = true, expectedCount = 1)
+    fun `manual pause during a rebuffer leaves MediaTrail to the Exo listener`() {
+        verifyExoPlayPauseDoesNotEmitMediaTrail(Player.STATE_BUFFERING, hasRenderedFirstFrame = true)
     }
 
     @Test
-    fun `manual pause before the first frame does not notify the active addon`() {
-        verifyExplicitPauseNotification(Player.STATE_BUFFERING, hasRenderedFirstFrame = false, expectedCount = 0)
+    fun `manual pause before the first frame does not emit MediaTrail from the play pause handler`() {
+        verifyExoPlayPauseDoesNotEmitMediaTrail(Player.STATE_BUFFERING, hasRenderedFirstFrame = false)
     }
 
     @Test
-    fun `manual pause while playing leaves addon notification to the player listener`() {
-        verifyExplicitPauseNotification(Player.STATE_READY, hasRenderedFirstFrame = true, expectedCount = 0)
+    fun `manual pause while playing leaves MediaTrail to the Exo listener`() {
+        verifyExoPlayPauseDoesNotEmitMediaTrail(Player.STATE_READY, hasRenderedFirstFrame = true)
     }
 
-    private fun verifyExplicitPauseNotification(
+    private fun verifyExoPlayPauseDoesNotEmitMediaTrail(
         playbackState: Int,
         hasRenderedFirstFrame: Boolean,
-        expectedCount: Int,
     ) {
         val controller = controllerWithExoPlayer(playWhenReady = true, playbackState = playbackState)
-        val target = AddonPlayerEventTarget("tv", "fixture")
-        val dispatcher = mockk<AddonEventDispatcher>(relaxed = true)
+        val dispatcher = mockk<AddonPlayerEventDispatcher>(relaxed = true)
         every { controller.hasRenderedFirstFrame } returns hasRenderedFirstFrame
-        every { controller.contentType } returns target.type
-        every { controller.currentVideoId } returns target.videoId
-        every { controller.activeAddonPlayerEventTarget } returns target
-        every { controller.addonEventDispatcher } returns dispatcher
+        every { controller.addonPlayerEventDispatcher } returns dispatcher
+        every { controller.addonPlayerEventsEnabled } returns true
         every { controller._playbackTimeline } returns MutableStateFlow(PlaybackTimelineState(isLive = true))
 
         controller.onEvent(PlayerEvent.OnPlayPause, showPlaybackControls = false)
 
-        verify(exactly = expectedCount) { dispatcher.player(target, AddonPlayerAction.PAUSE, any(), any()) }
+        verify(exactly = 0) {
+            dispatcher.emit(any(), any(), any(), any(), any(), any())
+        }
     }
 
     private fun controllerWithExoPlayer(

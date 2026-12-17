@@ -1,6 +1,7 @@
 package com.nuvio.tv.data.local
 
 import com.nuvio.tv.TestPreferencesStore
+import com.nuvio.tv.core.addon.MediaTrailWatchedSync
 import com.nuvio.tv.core.profile.ProfileManager
 import com.nuvio.tv.domain.model.WatchedItem
 import io.mockk.every
@@ -91,7 +92,7 @@ class WatchedItemsPendingProviderMarksTest {
         every { factory.get(any(), any()) } returns store
         val profileManager = mockk<ProfileManager>()
         every { profileManager.activeProfileId } returns MutableStateFlow(1)
-        return WatchedItemsPreferences(factory, profileManager)
+        return WatchedItemsPreferences(factory, profileManager, mockk<MediaTrailWatchedSync>(relaxed = true))
     }
 
     private fun item(contentId: String, season: Int? = null, episode: Int? = null, watchedAt: Long = 10L) =

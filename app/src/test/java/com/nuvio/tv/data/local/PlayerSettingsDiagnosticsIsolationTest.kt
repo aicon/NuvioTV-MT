@@ -268,7 +268,11 @@ class PlayerSettingsDiagnosticsIsolationTest {
         val profileManager = mockk<ProfileManager>(relaxed = true) {
             every { this@mockk.activeProfileId } returns activeProfileId
         }
-        val context = mockk<Context>(relaxed = true)
+        val tempDir = Files.createTempDirectory("player_settings_diagnostics").toFile()
+        val context = mockk<Context>(relaxed = true) {
+            every { applicationContext } returns this
+            every { filesDir } returns tempDir
+        }
         val dataStore = PlayerSettingsDataStore(factory, profileManager, context)
         return Harness(dataStore, activeProfileId, stores)
     }

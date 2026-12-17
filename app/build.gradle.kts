@@ -135,12 +135,12 @@ android {
     ndkVersion = "29.0.14206865"
 
     defaultConfig {
-        applicationId = "com.aicon.nuviotv"
+        applicationId = "com.aicon.nuviotv.mt"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1114
-        versionName = "1.1.0.05"
+        versionCode = 1115
+        versionName = "1.1.0.06"
 
         buildConfigField("String", "PARENTAL_GUIDE_API_URL", "\"${localProperties.getProperty("PARENTAL_GUIDE_API_URL", "")}\"")
         buildConfigField("String", "INTRODB_API_URL", "\"${localProperties.getProperty("INTRODB_API_URL", "")}\"")
@@ -382,7 +382,7 @@ android {
 androidComponents {
     onVariants(selector().withBuildType("debug")) { variant ->
         val isPlaystore = variant.productFlavors.any { it.second == "playstore" }
-        variant.applicationId.set(if (isPlaystore) "com.aicon.nuviotv.playstore.debug" else "com.aicon.nuviotv.debug")
+        variant.applicationId.set(if (isPlaystore) "com.aicon.nuviotv.mt.playstore.debug" else "com.aicon.nuviotv.mt.debug")
     }
     // Only the full flavor ships the in-app updater.
     onVariants(selector().withFlavor("distribution" to "full")) { variant ->

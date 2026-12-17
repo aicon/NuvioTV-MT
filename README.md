@@ -23,7 +23,7 @@ This fork exists so the Android TV client works as tightly as possible with **[M
 ## ✨ Key Additions & Differences
 
 ### 1. Side-by-Side Coexistence
-- **Package Identifier:** `com.aicon.nuviotv`.
+- **Package Identifier:** `com.aicon.nuviotv.mt`. From `1.1.0.06` this replaces `com.aicon.nuviotv`, so the new build installs beside that older fork build.
 - Installs completely independently alongside the official NuvioTV app (`com.nuvio.tv`) without overwriting it.
 - **Launcher name:** **Nuvio-MT**
 

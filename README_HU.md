@@ -23,7 +23,7 @@ Ez a fork azért készült, hogy az Android TV kliens a lehető legszorosabban m
 ## ✨ Főbb funkciók és eltérések
 
 ### 1. Párhuzamos telepíthetőség
-- **Csomagnév:** `com.aicon.nuviotv`.
+- **Csomagnév:** `com.aicon.nuviotv.mt`. Az `1.1.0.06` a korábbi `com.aicon.nuviotv` helyett ezt használja, ezért a régi fork-példány mellé külön alkalmazásként települ.
 - Teljesen függetlenül telepíthető a hivatalos NuvioTV (`com.nuvio.tv`) mellé, nem írja felül azt.
 - **Indítóikon neve:** **Nuvio-MT**
 

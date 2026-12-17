@@ -208,6 +208,10 @@ jobs:
               echo
               printf '%s\n' "${body}"
             fi
+            if [[ -f product-release-notes.md ]]; then
+              echo
+              cat product-release-notes.md
+            fi
             echo
             echo "## Install"
             echo

@@ -1,5 +1,6 @@
 package com.nuvio.tv.data.repository
 
+import com.nuvio.tv.core.addon.MediaTrailWatchedSync
 import com.nuvio.tv.core.auth.AuthManager
 import com.nuvio.tv.data.local.testWatchProgressRepository
 import com.nuvio.tv.data.local.traktProgressProviderMock
@@ -347,7 +348,11 @@ class WatchProgressRepositoryProfileIsolationTest {
         val progressPreferences = if (factory != null) WatchProgressPreferences(factory, profileManager) else {
             mockk<WatchProgressPreferences>(relaxed = true).also { coEvery { it.getAllRawEntries(any()) } returns emptyMap() }
         }
-        val watchedPreferences = if (factory != null) WatchedItemsPreferences(factory, profileManager) else mockk<WatchedItemsPreferences>(relaxed = true)
+        val watchedPreferences = if (factory != null) {
+            WatchedItemsPreferences(factory, profileManager, mockk<MediaTrailWatchedSync>(relaxed = true))
+        } else {
+            mockk<WatchedItemsPreferences>(relaxed = true)
+        }
         val mutationStore = mockk<WatchStateMutationStore>(relaxed = true)
         val authManager = mockk<AuthManager>(relaxed = true)
         every { authManager.isAuthenticated } returns false
