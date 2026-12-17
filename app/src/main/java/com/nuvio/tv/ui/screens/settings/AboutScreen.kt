@@ -42,7 +42,6 @@ import com.nuvio.tv.BuildConfig
 import com.nuvio.tv.R
 import com.nuvio.tv.core.build.AppFeaturePolicy
 import com.nuvio.tv.ui.components.MemberBrandWordmark
-
 @Composable
 fun AboutScreen(
     onNavigateToSupportersContributors: () -> Unit = {},
