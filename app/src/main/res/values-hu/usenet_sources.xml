@@ -202,7 +202,6 @@
     <string name="usenet_stats_sessions">Munkamenetek</string>
     <string name="usenet_stats_sessions_failed">%1$d (%2$d nem nyílt meg)</string>
 
-    <string name="usenet_title_search_filters">Címalapú keresés szűrői</string>
     <string name="usenet_reject_conflicting_ids">Ütköző azonosítók elutasítása</string>
     <string name="usenet_reject_conflicting_ids_hint">Elrejti a címalapú keresés találatait, ha a jelentett IMDb-, TMDB- vagy TVDB-azonosító eltér ugyanannak a katalógusnak egy ismert azonosítójától.</string>
     <string name="usenet_strict_title_matching">Kétes címegyezések elrejtése</string>
